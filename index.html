@@ -23,7 +23,7 @@ button { cursor: pointer; font-family: inherit; }
 
 /* ─── CSS VARIABLES ─────────────────────────────────────────── */
 :root {
-  --primary:   #003242;
+  --primary:   #2b99be;
   --primary-d: #001f2b;
   --primary-m: #004d63;
   --green:     #81d742;
@@ -53,7 +53,7 @@ button { cursor: pointer; font-family: inherit; }
 }
 .site-btn {
   display: inline-block;
-  background: var(--primary);
+  background: #2b99be;
   color: var(--white);
   font-family: var(--font-m);
   font-size: 14px; font-weight: 700;
@@ -74,7 +74,7 @@ button { cursor: pointer; font-family: inherit; }
 
 /* ─── HEADER TOP BAR ─────────────────────────────────────────── */
 .header-top {
-  background: var(--topbar);
+  background: #1e73be;
   padding: 6px var(--gap);
   display: flex; align-items: center; justify-content: space-between;
   flex-wrap: wrap; gap: 6px;
@@ -184,7 +184,7 @@ button { cursor: pointer; font-family: inherit; }
 }
 .hero-badge {
   display: inline-block;
-  background: var(--green-l);
+  background: rgb(11 78 138 / 88%);
   border: 1px solid var(--green-b);
   color: var(--green);
   font-family: var(--font-m);
@@ -199,7 +199,7 @@ button { cursor: pointer; font-family: inherit; }
   letter-spacing: .5px; margin-bottom: 16px;
   text-transform: uppercase; line-height: 1.05;
 }
-.hero h1 .accent { color: var(--green); }
+.hero h1 .accent { color: #05123ecc; }
 .hero-tagline {
   font-family: var(--font-p);
   font-size: 17px; font-style: italic;
@@ -443,12 +443,12 @@ section { padding: 90px var(--gap); }
   font-family: var(--font-p); font-size: 15px;
 }
 .appt-hours {
-  background: var(--green-l); border: 1px solid var(--green-b);
+  background: rgb(11 78 138 / 88%); border: 1px solid var(--green-b);
   border-radius: 10px; padding: 18px 22px;
 }
 .hours-label {
   font-family: var(--font-m); font-size: 11px;
-  font-weight: 600; color: var(--green);
+  font-weight: 800; color: white;
   letter-spacing: 1px; text-transform: uppercase; margin-bottom: 5px;
 }
 .hours-val { color: rgba(255,255,255,.8); font-size: 15px; }
@@ -561,12 +561,14 @@ textarea.form-control { resize: none; }
 }
 
 /* ─── FOOTER ─────────────────────────────────────────────────── */
-.footer { background: var(--primary-d); padding: 64px var(--gap) 0; }
+.footer { background: #2b99be; padding: 64px var(--gap) 0;color:white }
 .footer-grid {
   display: grid;
+  color: white;
   grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
   gap: 48px; max-width: var(--max-w); margin: 0 auto;
 }
+
 .footer-logo-main {
   font-family: var(--font-h); font-size: 22px;
   font-weight: 700; color: var(--white);
@@ -579,35 +581,36 @@ textarea.form-control { resize: none; }
 }
 .footer-about-text {
   font-size: 14px; line-height: 1.8;
-  color: rgba(255,255,255,.5); margin-bottom: 20px;
+  color: white; margin-bottom: 20px;
 }
 .footer-socials { display: flex; gap: 10px; }
 .social-btn {
   width: 36px; height: 36px;
-  background: rgba(255,255,255,.08);
+  background: rgba(255,255,255,.1);
   border-radius: 50%; display: flex;
   align-items: center; justify-content: center;
   color: rgba(255,255,255,.55);
   font-size: 14px; transition: background .2s, color .2s;
 }
-.social-btn:hover { background: var(--green); color: var(--primary); }
+.social-btn:hover { background: #001f2b; color: var(--primary); }
 .footer-col h4 {
   font-family: var(--font-h); font-size: 20px;
-  font-weight: 700; color: var(--white);
+  font-weight: 700;
+  color: white;
   text-transform: uppercase; letter-spacing: .5px;
   margin-bottom: 20px;
 }
 .footer-links { display: flex; flex-direction: column; gap: 0; }
 .footer-links a {
-  font-size: 14px; color: rgba(255,255,255,.5);
+  font-size: 14px; color: white;
   padding: 5px 0; font-family: var(--font-b);
   transition: color .2s;
 }
 .footer-links a::before { content: '› '; }
-.footer-links a:hover { color: var(--green); }
+.footer-links a:hover { color: #004d63; }
 .footer-address {
   font-size: 14px; line-height: 1.8;
-  color: rgba(255,255,255,.5); margin-bottom: 14px;
+  color: white; margin-bottom: 14px;
 }
 .footer-phone {
   font-size: 16px; font-weight: 600;
@@ -624,7 +627,7 @@ textarea.form-control { resize: none; }
   letter-spacing: 1px; text-transform: uppercase;
   margin-bottom: 4px;
 }
-.footer-hours-val {
+.footer-hours.-val {
   font-size: 13px; color: rgba(255,255,255,.5);
 }
 .footer-divider {
@@ -1067,7 +1070,7 @@ textarea.form-control { resize: none; }
 </section>
 
 <!-- ─── LIVE SESSIONS VIDEOS ───────────────────────────────────── -->
-<section class="videos-section" id="videos">
+<!-- <section class="videos-section" id="videos">
   <div class="container">
     <h5 class="sec-label">Live Sessions</h5>
     <div class="videos-grid">
@@ -1109,7 +1112,7 @@ textarea.form-control { resize: none; }
       </div>
     </div>
   </div>
-</section>
+</section> -->
 
 <!-- ─── FOOTER ────────────────────────────────────────────────── -->
 <footer class="footer">
